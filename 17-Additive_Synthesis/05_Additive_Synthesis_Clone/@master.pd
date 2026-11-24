@@ -1,4 +1,4 @@
-#N canvas 2094 136 684 256 12;
+#N canvas 549 152 684 256 12;
 #X obj 19 24 add_synth;
 #X text 340 58 Trigger with Space Bar;
 #X text 24 220 © Alexander Bauer 2026;

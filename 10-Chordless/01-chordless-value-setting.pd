@@ -1,4 +1,4 @@
-#N canvas 339 101 558 279 12;
+#N canvas 1761 191 558 279 12;
 #X floatatom 348 229 5 0 0 0 - - - 0;
 #X msg 68 151 50;
 #X floatatom 115 153 5 0 0 0 - - - 0;
@@ -12,6 +12,7 @@
 #X obj 217 186 value val1;
 #X text 313 187 ==;
 #X obj 68 112 loadbang;
+#X floatatom 247 150 5 0 0 0 - - - 0;
 #X connect 1 0 3 0;
 #X connect 2 0 3 0;
 #X connect 4 0 7 0;
@@ -19,3 +20,4 @@
 #X connect 9 0 10 0;
 #X connect 10 0 8 0;
 #X connect 12 0 1 0;
+#X connect 13 0 10 0;
