@@ -7,9 +7,11 @@ at the Studio Electronic Music (SEM) at the University Mozarteum, Salzburg, Aust
 
 1. Download the ZIP archive of this tutorial (Copy → Download ZIP or https://github.com/bornhoeft/sem-pd/zipball/master) and unpack it.
 
-2. Start the Pure Data application you have downloaded for your system from http://puredata.info/downloads
+2. Rename the folder to "sem-pd"
 
-3. Navigate to the Help menu. Choose "Browser".
+3. Start the Pure Data application you have downloaded for your system from http://puredata.info/downloads
+
+4. Navigate to the Help menu. Choose "Browser".
 
 <img width="697" height="487" alt="Bildschirmfoto 2025-09-30 um 10 18 02" src="https://github.com/user-attachments/assets/4c89c77c-d25d-46f3-8491-b555bcbf8961" />
 
@@ -17,7 +19,7 @@ at the Studio Electronic Music (SEM) at the University Mozarteum, Salzburg, Aust
 
 <img width="353" height="490" alt="Bildschirmfoto 2025-09-30 um 10 19 14" src="https://github.com/user-attachments/assets/ab28989a-117a-480e-bb8f-0be2f65242c9" />
 
-5. Rename the unpacked ZIP archive to e.g. "sem-pd" and copy it into the opened folder (Contents/Resources/doc):
+5. Move the folder "sem-pd" into the opened folder (Contents/Resources/doc):
 
 <img width="920" height="648" alt="Bildschirmfoto 2025-09-30 um 10 20 58" src="https://github.com/user-attachments/assets/946b8f7c-0701-4bc5-aef7-001bd3dd6bd4" />
 
