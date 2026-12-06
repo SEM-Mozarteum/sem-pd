@@ -5,7 +5,8 @@ at the Studio Electronic Music (SEM) at the University Mozarteum, Salzburg, Aust
 
 ## Installation / Usage (Mac & Windows)
 
-1. Download the ZIP archive of this tutorial (Copy → Download ZIP or https://github.com/bornhoeft/sem-pd/zipball/master) and unpack it.
+1. Download the ZIP archive of this tutorial<br>
+Copy → Download ZIP or [https://github.com/SEM-Mozarteum/sem-pd/zipball/master](https://github.com/SEM-Mozarteum/sem-pd/zipball/master) and unpack it.
 
 2. Rename the folder to "sem-pd"
 
