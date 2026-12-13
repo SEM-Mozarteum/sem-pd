@@ -1,4 +1,4 @@
-#N canvas 532 152 535 639 12;
+#N canvas 555 44 535 639 12;
 #X floatatom 217 247 5 0 0 0 - - - 0;
 #X obj 217 218 + 50;
 #X obj 217 192 random 21;
