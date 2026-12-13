@@ -1,4 +1,4 @@
-#N canvas 870 126 460 582 12;
+#N canvas 692 111 460 582 12;
 #X text 12 199 To make a subpatch \, create an object that started with the word "pd" \, then type anything after that to identify it.;
 #X obj 34 406 bng 18 250 50 0 empty empty Count 0 -8 0 14 #fcfcfc #000000 #000000;
 #X obj 34 459 nbx 4 18 -1e+37 1e+37 0 0 empty empty empty 0 30 0 16 #fcfcfc #000000 #000000 0 256;
@@ -31,7 +31,7 @@
 #X text 130 433 A subpatch with 2 inlets and 1 outlet;
 #X text 14 66 A process can be bundled in a subpatch to organize the logical hierarchy of a patch;
 #X text 80 163 ^-- click or right-click here and select "Open";
-#N canvas 872 164 298 286 metro 0;
+#N canvas 1721 179 298 286 metro 0;
 #X obj 140 91 loadbang;
 #X obj 139 149 float;
 #X obj 198 149 + 1;
@@ -45,10 +45,10 @@
 #X connect 2 0 1 1;
 #X connect 4 0 1 0;
 #X restore 14 139 pd metro;
-#N canvas 847 450 247 113 empty_subpatch 0;
+#N canvas 1894 238 247 113 empty_subpatch 0;
 #X text 39 39 just an empty patch;
 #X restore 201 139 pd empty_subpatch;
-#N canvas 1314 343 278 227 metro-1000 0;
+#N canvas 1262 150 238 218 metro-1000 0;
 #X obj 63 101 f;
 #X obj 109 101 + 1;
 #X obj 63 63 metro 1000;
@@ -66,12 +66,12 @@
 #X floatatom 281 308 5 0 0 0 - - - 0;
 #N canvas 353 378 450 300 README 0;
 #X restore 328 546 pd README;
-#N canvas 392 287 312 161 2functions 1;
+#N canvas 1170 205 748 237 2functions 1;
 #X obj 33 101 f;
 #X obj 72 97 + 1;
 #X obj 33 63 metro 1000;
-#X obj 36 25 inlet toggle;
-#X obj 33 126 outlet number;
+#X obj 42 28 inlet toggle;
+#X obj 32 132 outlet number;
 #X obj 156 118 outlet number2;
 #X obj 157 28 inlet;
 #X obj 156 81 + 34;
@@ -83,6 +83,10 @@
 #X connect 6 0 7 0;
 #X connect 7 0 5 0;
 #X restore 281 282 pd 2functions;
+#N canvas 1624 124 450 300 name 0;
+#N canvas 1662 345 450 300 name 0;
+#X restore 75 70 pd name;
+#X restore 264 100 pd name;
 #X connect 1 0 4 0;
 #X connect 3 0 4 1;
 #X connect 4 0 2 0;

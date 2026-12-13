@@ -1,4 +1,4 @@
-#N canvas 343 118 571 541 12;
+#N canvas 1812 148 931 541 12;
 #X floatatom 38 285 5 0 0 0 - - - 0;
 #X floatatom 58 385 5 0 0 0 - - - 0;
 #X obj 38 311 s message1;
@@ -27,11 +27,12 @@
 #X floatatom 275 402 5 0 0 0 - - - 0;
 #X obj 275 371 r message2;
 #X obj 144 312 s message1;
-#X floatatom 43 478 5 0 0 0 - - number-send 0;
+#X floatatom 43 486 5 0 0 0 - - number-send 0;
 #X floatatom 375 499 5 0 0 0 - - - 0;
 #X text 88 476 drag this (right click > properties to see the send name), f 32;
 #X text 42 444 built-in send and receives of a number object;
 #X obj 375 478 receive number-send;
+#X obj 603 394 hsl 162 19 0 127 0 0 empty number-send empty -2 -10 0 12 #fcfcfc #000000 #000000 0 1;
 #X connect 0 0 2 0;
 #X connect 3 0 1 0;
 #X connect 5 0 6 0;
