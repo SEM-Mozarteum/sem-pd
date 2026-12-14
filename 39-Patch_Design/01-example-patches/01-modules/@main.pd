@@ -12,7 +12,7 @@
 #X text 102 129 patch matrix physical inputs -> patch inputs;
 #X text 102 165 patch matrix patch outputs -> physical outputs;
 #X restore 384 36 pd init;
-#N canvas 0 209 295 280 info 1;
+#N canvas 0 209 295 280 info 0;
 #X text 43 67 (c) 2001 by <name of composer>;
 #X text 41 112 see README.txt for instructions;
 #X text 40 23 <Title>;
