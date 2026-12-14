@@ -1,14 +1,11 @@
-#N canvas 626 222 530 450 12;
-#X text 17 54 Unlike message processing \, which is always running
-\, audio processing can be switched on and off. This is also known
-as "DSP" or Digital Signal Processing.;
+#N canvas 296 169 552 574 12;
+#X text 17 54 Unlike message processing \, which is always running \, audio processing can be switched on and off. This is also known as "DSP" or Digital Signal Processing.;
 #X msg 22 289 \; pd dsp 0;
 #X msg 131 290 \; pd dsp 1;
 #X text 22 259 off (0);
 #X text 131 260 on (1);
 #X msg 226 288 \; pd dsp \$1;
-#X obj 226 261 tgl 15 0 empty empty empty 0 -6 0 8 -262144 -1 -1 0
-1;
+#X obj 226 261 tgl 15 0 empty empty empty 0 -6 0 8 #fcfcfc #000000 #000000 0 1;
 #X text 251 260 use a toggle;
 #X text 106 350 Key commands:;
 #X text 44 409 GNU/Linux and Windows:;
@@ -26,20 +23,18 @@ as "DSP" or Digital Signal Processing.;
 #X text 15 226 - there are key commands;
 #X text 15 199 - there are high-level objects \, like [pddp/dsp].;
 #N canvas 666 227 531 389 4'33" 0;
-#X obj 40 108 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
--1;
+#X obj 40 108 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
 #X msg 40 127 \; pd dsp 1;
 #X msg 40 306 \; pd dsp 0;
 #X obj 40 171 bang~;
-#X floatatom 40 255 5 0 0 0 - - -;
+#X floatatom 40 255 5 0 0 0 - - - 0;
 #X msg 40 199 1;
 #X obj 40 228 +;
 #X obj 39 75 block~ 64;
 #X text 36 43 silence_computated@SR44100;
 #X obj 40 279 sel 188115;
 #X text 37 20 hommage à john cage;
-#X text 95 171 Bang~ outputs a bang after each DSP cycle (64 samples).
-;
+#X text 95 171 Bang~ outputs a bang after each DSP cycle (64 samples).;
 #X text 136 279 64 * 188115 / 44100 = 273 = 4 min 33 sec;
 #X connect 0 0 1 0;
 #X connect 3 0 5 0;
@@ -48,5 +43,22 @@ as "DSP" or Digital Signal Processing.;
 #X connect 5 0 6 0;
 #X connect 6 0 4 0;
 #X connect 9 0 2 0;
-#X restore 406 266 pd 4'33";
+#X restore 416 270 pd 4'33";
+#X obj 44 497 tgl 20 0 empty empty empty 0 -10 0 12 #fcfcfc #000000 #000000 0 1;
+#X obj 44 522 bng 20 250 50 0 empty empty empty 0 -10 0 12 #dfdfdf #000000 #000000;
+#X obj 306 471 siginfo~ blocksize;
+#X floatatom 306 496 5 0 0 0 - - - 0;
+#X text 41 450 reports on DSP on/off;
+#X text 304 453 only reports on DSP on;
+#X obj 44 472 siginfo~ dspstate blocksize;
+#X floatatom 230 497 5 0 0 0 - - - 0;
+#X obj 306 521 bng 20 250 50 0 empty empty empty 0 -10 0 12 #dfdfdf #000000 #000000;
+#X obj 230 521 bng 20 250 50 0 empty empty empty 0 -10 0 12 #dfdfdf #000000 #000000;
+#X text 432 247 :-);
 #X connect 6 0 5 0;
+#X connect 24 0 25 0;
+#X connect 26 0 27 0;
+#X connect 27 0 32 0;
+#X connect 30 0 24 0;
+#X connect 30 1 31 0;
+#X connect 31 0 33 0;
