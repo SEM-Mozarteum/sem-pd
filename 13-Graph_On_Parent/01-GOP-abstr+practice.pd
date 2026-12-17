@@ -3,7 +3,7 @@
 #X text 15 117 Open one of the instances of the same abstraction (chn.pd \, created with [chn 1 Floete] and [chn 2 Violine]) by clicking on the Canvas area and selecting "Open":;
 #X text 25 424 GOP is working with subpatches as well but without the possibility to set different variables:;
 #X obj 120 205 chn 1 Floete;
-#N canvas 582 286 223 273 subpatch 1;
+#N canvas 582 286 223 273 subpatch 0;
 #X obj 62 5 adc~;
 #X obj 62 96 vu 15 120 empty empty -1 -8 0 10 #404040 #000000 1 0;
 #X obj 127 6 loadbang;
@@ -18,7 +18,7 @@
 #X restore 219 474 pd subpatch;
 #X text 15 55 One method to reduce a patch just to the relevant graphical objects is by display only selected areas of an abstracion with the "graph on parent" (GOP) feature.;
 #X obj 250 205 chn 2 Violine;
-#N canvas 218 213 472 367 practice 0;
+#N canvas 1120 335 472 367 practice 1;
 #X text 18 21 Change one abstraction by using the Graph on Parent (GOP) feature to display only the relevant parts of it in the parent patch. Play three instances of this abstraction.;
 #X obj 29 150 metro 500;
 #X obj 29 227 f 60;
