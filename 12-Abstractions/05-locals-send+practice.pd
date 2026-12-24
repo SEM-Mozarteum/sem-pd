@@ -17,7 +17,7 @@
 #X obj 85 160 local-send one;
 #X obj 341 161 local-send two;
 #X obj 395 19 declare -path subfolder;
-#N canvas 92 123 539 163 practice 0;
+#N canvas 92 123 490 156 practice 1;
 #X text 27 25 Write a midi-player that repeats one note as an abstraction.;
 #X text 26 44 Make four instances of this and label them individuall using creation arguments.;
 #X text 26 80 For each player \, create individual send/receive objects using variables in the object's names.;
